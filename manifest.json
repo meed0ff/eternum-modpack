@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.1 - test 2",
+  "packVersion": "1.1 - test 3",
   "server": {
     "name": "Eternum",
     "ip": "eternum.aurorix.pro"
@@ -25,11 +25,32 @@
       "size": 18382
     },
     {
+      "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/mods/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
+      "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702",
+      "size": 368896
+    },
+    {
       "path": "mods/chat_heads-0.15.7-neoforge-1.21.jar",
       "source": "github",
       "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/mods/chat_heads-0.15.7-neoforge-1.21.jar",
       "sha256": "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391",
       "size": 91948
+    },
+    {
+      "path": "mods/ferritecore-7.0.3-neoforge.jar",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/mods/ferritecore-7.0.3-neoforge.jar",
+      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+      "size": 121559
+    },
+    {
+      "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/mods/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+      "size": 2540723
     },
     {
       "path": "mods/jei-1.21.1-neoforge-19.76.1.481.jar",
