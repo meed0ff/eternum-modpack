@@ -1,0 +1,4 @@
+{
+  "patchouli.networking.open_book.failed": "Failed to open book %s",
+  "patchouli.networking.reload_contents.failed": "Failed to reload contents %S"
+}

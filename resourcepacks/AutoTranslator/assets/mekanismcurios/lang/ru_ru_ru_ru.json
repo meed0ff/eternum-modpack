@@ -1,0 +1,12 @@
+{
+  "key.mekanismcurios.quickteleport.notfound": "Teleporter not found in this frequency.",
+  "key.mekanismcurios.quickteleport.noenergy": "Your Portable Teleporter is out of energy.",
+  "curios.identifier.qio": "QIO",
+  "key.mekanismcurios.quickteleport.notconnected": "Portable Teleporter not linked.",
+  "key.mekanismcurios.portableteleporter": "Open Portable Teleporter",
+  "key.mekanismcurios.quickteleport": "Quick-Teleport",
+  "key.mekanismcurios.protableqio": "Open Portable QIO",
+  "key.mekanismcurios.quickteleport.empty": "You don\u0027t have any Portable Teleporter in your curios.",
+  "key.categories.mekanismcurios": "Mekanism Curios",
+  "curios.identifier.teleporter": "Teleporter"
+}

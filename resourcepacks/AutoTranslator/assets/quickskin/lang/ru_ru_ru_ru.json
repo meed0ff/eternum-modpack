@@ -1,0 +1,14 @@
+{
+  "quickskin.context.edit_cape": "Edit",
+  "quickskin.menu.skins": "Skins",
+  "quickskin.cape.section.favorites": "Favourites",
+  "quickskin.button.confirm": "Confirm",
+  "quickskin.button.skin_websites": "Skin Websites",
+  "quickskin.menu.body_width": "Body: %s",
+  "quickskin.button.website_hd": "HD",
+  "quickskin.dropzone.capes.short_click": "or drop",
+  "quickskin.dropzone.capes.short_main": "Import",
+  "quickskin.tooltip.import_skin": "Import a skin (or drop files anywhere)",
+  "quickskin.button.website_normal": "Normal",
+  "quickskin.tooltip.body_width": "Arm width of the previewed skin"
+}

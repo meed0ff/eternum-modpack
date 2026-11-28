@@ -1,0 +1,8 @@
+{
+  "apothic_attributes:cooldown_reduction.desc": "Reduces the cooldown of triggered abilities and effects. Cooldowns use the ⌛ symbol.",
+  "attribute.name.generic.gravity.desc": "Acceleration towards the ground, in blocks/s²",
+  "apothic_attributes:cooldown_reduction": "Cooldown Reduction",
+  "attribute.name.player.block_interaction_range.desc": "How far you can interact with blocks, in blocks.",
+  "attribute.name.generic.step_height.desc": "How many blocks you may step up without jumping.",
+  "attribute.name.player.entity_interaction_range.desc": "How far you can interact with entities, in blocks."
+}

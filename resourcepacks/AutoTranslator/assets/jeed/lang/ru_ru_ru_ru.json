@@ -1,0 +1,16 @@
+{
+  "effect.mynethersdelight.g_pungent.description": "Heals from heat sources when combined with fire resistance.  Deals damage instead without it.",
+  "effect.enigmaticlegacy.growing_hunger.description": "Drains hunger over time,  but grants increased damage and life steal.",
+  "effect.species.birtd.description": "Stuns the afflicted and prevents them from moving, but not fighting back.",
+  "effect.goodending.strong_immunity.description": "Strong immunity removes a harmful effect, then downgrades to contemporary immunity.",
+  "effect.mynethersdelight.b_pungent.description": "Deals fire damage when near a heat source.  Heals instead if you also have fire resistance.",
+  "jeed.tooltip.neutral": "Neutral",
+  "effect.apothic_attributes.vitality.description": "Increases healing received by 20% each level.",
+  "effect.apothic_attributes.flying.description": "Enables Creative flight.",
+  "effect.mowziesmobs.sunblock.description": "The Umvuthana are protecting their chief!  Stop them before you\u0027re overwhelmed!",
+  "effect.goodending.contemporary_immunity.description": "Contemporary immunity removes a harmful effect, then downgrades to shattered immunity.",
+  "effect.apothic_attributes.grievious.description": "Reduces healing received by 20% each level.",
+  "effect.species.wither_resistance.description": "Grants immunity to the Wither effect.",
+  "effect.goodending.shattered_immunity.description": "Shattered immunity removes a harmful effect, then dissipates.",
+  "effect.enigmaticlegacy.growing_bloodlust.description": "Drains health over time, but grants increased damage and life steal.  Only applied if the bearer of the curse has eaten the forbidden fruit."
+}

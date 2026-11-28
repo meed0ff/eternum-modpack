@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.1 - test 3",
+  "packVersion": "1.0",
   "server": {
     "name": "Eternum",
     "ip": "eternum.aurorix.pro"
@@ -10,8 +10,8 @@
   },
   "loader": {
     "type": "neoforge",
-    "version": "21.1.268",
-    "installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar"
+    "version": "21.1.267",
+    "installer_url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.267/neoforge-21.1.267-installer.jar"
   },
   "elyby": {
     "clientId": "astralforge1"
@@ -753,13 +753,6 @@
       "size": 396146
     },
     {
-      "path": "mods/kubejsstudio-neoforge-1.21.1-1.3.0.jar",
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/Hg4Bm0qD/versions/LEDg1K1f/kubejsstudio-neoforge-1.21.1-1.3.0.jar",
-      "sha256": "f0cde96e078f00f37391a8d39ff4ae57dbc4aab7e6c67c6fcac6355aaba3e603",
-      "size": 8769365
-    },
-    {
       "path": "mods/kubejstweaks-1.0.7.jar",
       "source": "github",
       "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/mods/kubejstweaks-1.0.7.jar",
@@ -1283,6 +1276,1049 @@
       "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
       "sha256": "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7",
       "size": 1427078
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/ae2/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/ae2/lang/ru_ru_ru_ru.json",
+      "sha256": "356a745a917249b3c3a1db62c19f3cff45c9c1800746b1a0101321defee533f0",
+      "size": 118
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/ae2wtlib/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/ae2wtlib/lang/ru_ru_ru_ru.json",
+      "sha256": "7411882bdfab61365e418a728b63d7c47a15faab8d09469e252dbb300e30fda8",
+      "size": 1029
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/ae2wtlib_api/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/ae2wtlib_api/lang/ru_ru_ru_ru.json",
+      "sha256": "839beec9967ab201e7fbe10a008759c26a2883b088dab53d9986c9f9616c566b",
+      "size": 407
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/aeinfinitybooster/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/aeinfinitybooster/lang/ru_ru_ru_ru.json",
+      "sha256": "7643293b343dc74bd4b8df798e8939cbd447cde9a9b6f953d2ecb49883f8ae9e",
+      "size": 2352
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/apollib/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/apollib/lang/ru_ru_ru_ru.json",
+      "sha256": "e8fd0aae0c650296702917a1a214bbe99b1008835fd6c206e9facfb5bec12bfe",
+      "size": 405
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/apothic_attributes/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/apothic_attributes/lang/ru_ru_ru_ru.json",
+      "sha256": "fe573d9662d145f5cfa42a9bb05215067daa7f868f15c222a4eeb7532d6cd0fe",
+      "size": 612
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/appleskin/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/appleskin/lang/ru_ru_ru_ru.json",
+      "sha256": "755bf30cc7d17d5254b000a7e4a7614c1b7850cc6e9aeed68891880f34ade4dc",
+      "size": 1598
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/ars_elemental/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/ars_elemental/lang/ru_ru_ru_ru.json",
+      "sha256": "fafef1a4b0cc665f4c56631f6fbfa6662edc23a597db357a9779436d91f8ce38",
+      "size": 74537
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/balm/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/balm/lang/ru_ru_ru_ru.json",
+      "sha256": "d0cd0a9d774ff6cb91e36c6b57c18963985a220fea8bde1ad95662a728ecb9a2",
+      "size": 1803
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/betteradvancedtooltips/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/betteradvancedtooltips/lang/ru_ru_ru_ru.json",
+      "sha256": "45104a26d8780860ac2693cee973efec7bd84e7068d6e9a6b178b6830cf2ee53",
+      "size": 431
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/bettercombat/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/bettercombat/lang/ru_ru_ru_ru.json",
+      "sha256": "f49fde19263e780ad267189c1869c9bd247bc6f6d72ee78388f5266a93b9aa15",
+      "size": 792
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/betterswordtrims/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/betterswordtrims/lang/ru_ru_ru_ru.json",
+      "sha256": "36b805b0e174cdeac2819e3474000e010a3c3301c6cefdf167886d5cc90da604",
+      "size": 2071
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/biolith/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/biolith/lang/ru_ru_ru_ru.json",
+      "sha256": "64db75287fac4e3132253526321e4580049aaf639ec960f930ad2a31cc3f6d60",
+      "size": 1464
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/c/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/c/lang/ru_ru_ru_ru.json",
+      "sha256": "cd819a85555a1d71d77bae6bad378f44fdb6a922cce4aa9af7d11ae45f43bb5b",
+      "size": 24162
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/cataclysm/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/cataclysm/lang/ru_ru_ru_ru.json",
+      "sha256": "2fb235fee16035d4d9174f5a040d80791f6b53b20cf50bfb8317a07dd4068d8a",
+      "size": 33847
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/combat_roll/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/combat_roll/lang/ru_ru_ru_ru.json",
+      "sha256": "b7b46b8f288ddc1a50371cd138048f84964ff7e64eb369af5eee9a142bec5b04",
+      "size": 370
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/controlling/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/controlling/lang/ru_ru_ru_ru.json",
+      "sha256": "7298ef261a39a875765854d938218567532e1b2c6d585bd27e35637772cda931",
+      "size": 82
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/create/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/create/lang/ru_ru_ru_ru.json",
+      "sha256": "36818625128e1287ff15e6d5c433ce8756af3954319a0e17060c0a6eed378104",
+      "size": 1470
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/create_dragons_plus/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/create_dragons_plus/lang/ru_ru_ru_ru.json",
+      "sha256": "f802dfbfd04df7c6495007e2d4403069e7d78ffe094715f857a6e473b380fe5e",
+      "size": 139
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/create_hypertube/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/create_hypertube/lang/ru_ru_ru_ru.json",
+      "sha256": "777e02cbf895a8aaf54e444efb17aea5c21c31b0656c05727515e829cc9dd69d",
+      "size": 3769
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/createaddition/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/createaddition/lang/ru_ru_ru_ru.json",
+      "sha256": "740121718dfd58a17c86fb2efbdbeab6c10724ef3705bdfa9661a83be638dcf7",
+      "size": 3414
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/curios/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/curios/lang/ru_ru_ru_ru.json",
+      "sha256": "986ce9767c9d25b0b20748ff31bd645037357215b1dc2b4de03872fff5373dfe",
+      "size": 197
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/cwb/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/cwb/lang/ru_ru_ru_ru.json",
+      "sha256": "8c579980d4d66a2ec0b7ef3580cd57c5c2cc11aa9c606edd1366239b6e691e58",
+      "size": 60
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/do_a_barrel_roll/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/do_a_barrel_roll/lang/ru_ru_ru_ru.json",
+      "sha256": "536c8f0dfe2ac32b0b5804b7059bca31ca9d22af69d75a6ea4c958b1303c2663",
+      "size": 19062
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/dungeonconfig/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/dungeonconfig/lang/ru_ru_ru_ru.json",
+      "sha256": "ebaa7c874566c102945236544e567bc643dabdd461fd1aeccbae1079d02fd1a5",
+      "size": 8071
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/dynamic_fps/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/dynamic_fps/lang/ru_ru_ru_ru.json",
+      "sha256": "682fea2cb45f3fc8ed44fbc7c8f40f5ad85a914919690102c3ec548dcc91a206",
+      "size": 1747
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/easymagic/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/easymagic/lang/ru_ru_ru_ru.json",
+      "sha256": "662aaff1166147385b75ee9405fef39ab3bff4c5ef6c8b0260a007f3fae36a5e",
+      "size": 400
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/emi/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/emi/lang/ru_ru_ru_ru.json",
+      "sha256": "50ae15a27420053ee9fc0b04bd6a7a81ed4ccf5509a8007cb469ff6c34b5aceb",
+      "size": 118
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/emi_enchanting/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/emi_enchanting/lang/ru_ru_ru_ru.json",
+      "sha256": "49be12a1e807c3bc7736813fe221ced53c8adb3d79ab7ff920eb15058ce8298a",
+      "size": 70
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/emi_loot/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/emi_loot/lang/ru_ru_ru_ru.json",
+      "sha256": "759022995068061275374f6f698150b4a3a07985586c3da97075a3e21e1c1eb1",
+      "size": 44894
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/emi_ores/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/emi_ores/lang/ru_ru_ru_ru.json",
+      "sha256": "00babbced49cd17acf40bcbedc7870462643ffb53b48886e56b0fc6154ac5fcc",
+      "size": 2196
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/entity_model_features/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/entity_model_features/lang/ru_ru_ru_ru.json",
+      "sha256": "02a35dc2a6cb2ca84e12dd736eb9538b2bdfd596f818a00aceffd8a37c218c83",
+      "size": 41366
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/entity_texture_features/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/entity_texture_features/lang/ru_ru_ru_ru.json",
+      "sha256": "4ecd4c2c3a5db955dfb3672f7444568643f5e33117bfe369c269081aacccabce",
+      "size": 5190
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/entityculling/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/entityculling/lang/ru_ru_ru_ru.json",
+      "sha256": "f2c60c8a48a94749381f0dd9ac5602c9339fc9527113347c24b8c2f7d066ec49",
+      "size": 1123
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/example_mod/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/example_mod/lang/ru_ru_ru_ru.json",
+      "sha256": "ac4f0581f09dd20552475f8c2446f669bd592aa5daf33e490da833a0d293b658",
+      "size": 92
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/extendedae/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/extendedae/lang/ru_ru_ru_ru.json",
+      "sha256": "ca509533b989582aefc0957b1d54a9ae6c602978e6d100551c0e10247fe80c0a",
+      "size": 803
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/fabric-convention-tags-v2/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/fabric-convention-tags-v2/lang/ru_ru_ru_ru.json",
+      "sha256": "d2f8f2b7106576b2767c93f218ed29d697dd6283514b94535f78986adf299325",
+      "size": 5933
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/fabric-data-attachment-api-v1/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/fabric-data-attachment-api-v1/lang/ru_ru_ru_ru.json",
+      "sha256": "e78bc24713ad5c8247a2e63866d503694e596f208c9ef5a0b41e1129005a358f",
+      "size": 964
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/fdlib/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/fdlib/lang/ru_ru_ru_ru.json",
+      "sha256": "6b1abac4906b968967595c9172d9912c15c346bf08d63d362bd687d2ec599b3f",
+      "size": 109
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/flywheel/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/flywheel/lang/ru_ru_ru_ru.json",
+      "sha256": "ce43af54a349c0cb1e6a94479c24d47527af0fd9f791cc9a567c817abea2bfbb",
+      "size": 988
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/fusion/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/fusion/lang/ru_ru_ru_ru.json",
+      "sha256": "6715fd30e83f3eb894ba407016c9fa9b0dd20be9fe96bb565f2a2467dd64e26b",
+      "size": 729
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/fzzy_config/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/fzzy_config/lang/ru_ru_ru_ru.json",
+      "sha256": "36458506dd118b71bc4da96a98f99513d25aeb7d82933fa1b77431fbc457c4f0",
+      "size": 131
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/guideme/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/guideme/lang/ru_ru_ru_ru.json",
+      "sha256": "3a6dba228497d24f1fd1efe28a5246c52df65ea0b6d2f5d355be00315596c1ea",
+      "size": 2116
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/ifs/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/ifs/lang/ru_ru_ru_ru.json",
+      "sha256": "cf5a60289f4a477106b7c01c718f06c43d7ee33678d168546b75ca840e4f3bd3",
+      "size": 903
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/industrialforegoing/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/industrialforegoing/lang/ru_ru_ru_ru.json",
+      "sha256": "489425a1b4ff8a066cff2eff825cfb1a5984ee71d87636fdbeb1d19dc521f5d8",
+      "size": 6703
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/industrialforegoingadditional/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/industrialforegoingadditional/lang/ru_ru_ru_ru.json",
+      "sha256": "5bdaea27f700dd37862665ffabbe98b93aa51391ec2699eed71f8885557ea1bd",
+      "size": 1242
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/integrated_stronghold/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/integrated_stronghold/lang/ru_ru_ru_ru.json",
+      "sha256": "daa4be90419ad5a60b9f28bdff939f45575cc932f7ee00d545fc85947a8198e7",
+      "size": 612
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/iris/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/iris/lang/ru_ru_ru_ru.json",
+      "sha256": "a5b5fa2ec1da7e090b78a3db97a8b83c9d64c3f3efab99e833235d9d79a102ab",
+      "size": 601
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/jade/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/jade/lang/ru_ru_ru_ru.json",
+      "sha256": "98e0503194343ec9def6f2d3492c651beb538f0df6c169cf30b32edd49b84a10",
+      "size": 7213
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/jeed/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/jeed/lang/ru_ru_ru_ru.json",
+      "sha256": "407539302673c6ed8817cd5b09d965d65c07da9e18475accc8a05197d5666040",
+      "size": 1685
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/jei/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/jei/lang/ru_ru_ru_ru.json",
+      "sha256": "45f488ff3dcd513ac1c970ce594017a7ba1a9439f5917ca6dc12a0ae154eff1b",
+      "size": 1284
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/jei_mekanism_multiblocks/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/jei_mekanism_multiblocks/lang/ru_ru_ru_ru.json",
+      "sha256": "92923442dbbf8800fc3d9b29377551b398e250339b7e9ff5979597dd4bebdbd3",
+      "size": 3171
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/kilagraph/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/kilagraph/lang/ru_ru_ru_ru.json",
+      "sha256": "7e095061e94c2e4f548fdd49d3b0c44291c886f622e45b39c549f7f292a15f53",
+      "size": 167209
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/kubejs/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/kubejs/lang/ru_ru_ru_ru.json",
+      "sha256": "242ac25cb734bcbf9040efc4d61bc6ef029c4fac690eacd5c08cb716f4c151d5",
+      "size": 985
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/kubejsstudio/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/kubejsstudio/lang/ru_ru_ru_ru.json",
+      "sha256": "853012ff7a7f0c009834f6307729cd7e1d120e2f3e43352c953e9dbf4f73b46a",
+      "size": 141054
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/kubejstweaks/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/kubejstweaks/lang/ru_ru_ru_ru.json",
+      "sha256": "69badb097ae8a17d08b7597a96d241ffc2ecff6007546d4bc2779fb1637bab91",
+      "size": 284
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/ldlib2/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/ldlib2/lang/ru_ru_ru_ru.json",
+      "sha256": "60196dc28cc3c24990cd4bf85ac98ac722273307f54ca61b65a021f0ca8ff24f",
+      "size": 34508
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/lionfishapi/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/lionfishapi/lang/ru_ru_ru_ru.json",
+      "sha256": "192bea933381ea2984dea0253000e2f8a5075400902d9240ed208241456a4e48",
+      "size": 314
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/mcwdoors/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/mcwdoors/lang/ru_ru_ru_ru.json",
+      "sha256": "1a41258c29efe424b26d77b9e879c5d80b1d19ab56d79d5f71bcb3ef80e86fdb",
+      "size": 95
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/mcwholidays/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/mcwholidays/lang/ru_ru_ru_ru.json",
+      "sha256": "a1d08462d77910191b12f93a8644b53e20b95873befbbc9de273b8a7b70325c3",
+      "size": 133
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/mcwpaintings/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/mcwpaintings/lang/ru_ru_ru_ru.json",
+      "sha256": "ddad63ed8b96adf3c39f4c3b7f1e59298f3625755a7973931ac98581fa7db45e",
+      "size": 4045
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/mcwpaths/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/mcwpaths/lang/ru_ru_ru_ru.json",
+      "sha256": "b2933d4b304e8d2014f465d5a3789083c3d92f6052ae873b46fba8730f9e61d1",
+      "size": 4807
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/mcwwindows/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/mcwwindows/lang/ru_ru_ru_ru.json",
+      "sha256": "5e9f3e4cc9faa1eed676d4d5cfbead8c2c3cf5d3e68502c962df9bfc838099cf",
+      "size": 52
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/mekagenjei/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/mekagenjei/lang/ru_ru_ru_ru.json",
+      "sha256": "68e29dc1b5014b86e683ecbd876188bcb28e202c52a5a356288ca760b6bb8d9c",
+      "size": 506
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/mekanism/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/mekanism/lang/ru_ru_ru_ru.json",
+      "sha256": "9f56460fcce16abc8c2350ac4b6f5a604f66c15fbc5bb20d04cafca4e425a6ee",
+      "size": 155895
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/mekanism_ponders/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/mekanism_ponders/lang/ru_ru_ru_ru.json",
+      "sha256": "2a2a76b560f630324015a3228a24ab861ded97ad9d4b4cb06958e1d34de58501",
+      "size": 24861
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/mekanism_unleashed/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/mekanism_unleashed/lang/ru_ru_ru_ru.json",
+      "sha256": "20ef7a5fd36c44fadbcc4fb37b9d320b88784160d4f4a45ffab3efc2f6567ef4",
+      "size": 185
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/mekanismadditions/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/mekanismadditions/lang/ru_ru_ru_ru.json",
+      "sha256": "ef93b56a3ea345ee0a3dbd9d2564dd4ef83ee11e5be39bcbe06cee2e131cab3e",
+      "size": 17356
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/mekanismcovers/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/mekanismcovers/lang/ru_ru_ru_ru.json",
+      "sha256": "8bf79b780fcc30ad78fdfd69319393a740ae3ed117fe3654e4ba1fcd006888b3",
+      "size": 156
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/mekanismcurios/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/mekanismcurios/lang/ru_ru_ru_ru.json",
+      "sha256": "0fc7f9905771ff2d4189ec55c00eb4b033fff51fff9f4f304501cb73d3b6e8cc",
+      "size": 698
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/mekanismgenerators/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/mekanismgenerators/lang/ru_ru_ru_ru.json",
+      "sha256": "00a07062d0f3f6d1c8e283c173954ab4319937b9b9822adceb53fbd92a5334aa",
+      "size": 19558
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/mekanismtools/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/mekanismtools/lang/ru_ru_ru_ru.json",
+      "sha256": "881c325be256ca334ca8aa6ab47e4e536a541ce45a134b3ae7461b8b012746dc",
+      "size": 77557
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/mekaweapons/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/mekaweapons/lang/ru_ru_ru_ru.json",
+      "sha256": "afd619216deda932458e8c223a1d76699febbf126f89475653a8dc50b03b3648",
+      "size": 1773
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/mezz_config/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/mezz_config/lang/ru_ru_ru_ru.json",
+      "sha256": "90ff45169d92e1dd767fb11d2fc83e49d32ba298086a9decbe9854188c1b66f3",
+      "size": 1750
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/midnightlib/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/midnightlib/lang/ru_ru_ru_ru.json",
+      "sha256": "290ac799a3883430b824ef9e11d90e37ce0917a97d9fe94509f2c5d802d191ed",
+      "size": 447
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/minecraft/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/minecraft/lang/ru_ru_ru_ru.json",
+      "sha256": "abe398b017e3e77e3dfba14a7158bef09228e187a633145d3f1ce98c34858232",
+      "size": 230
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/modernfix/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/modernfix/lang/ru_ru_ru_ru.json",
+      "sha256": "3838c31e4574de14cfce6aebf5c12af96df6e31b64f928145823c4d9ef7f649a",
+      "size": 7275
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/moonlight/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/moonlight/lang/ru_ru_ru_ru.json",
+      "sha256": "34563d25b0e95a9a68484bf246a98635464058cd83ca535fe2da2fa2d57b5331",
+      "size": 21724
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/moreculling/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/moreculling/lang/ru_ru_ru_ru.json",
+      "sha256": "53946cefa124af8b7ae186aef96a30699e00ff6fb4aeda9f2c0789ec2195fcb6",
+      "size": 294
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/neoforge/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/neoforge/lang/ru_ru_ru_ru.json",
+      "sha256": "00809e8f84a3aed830155729f8a86025bcd30af737110efaa97a7878d94fd999",
+      "size": 691
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/neoorigins/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/neoorigins/lang/ru_ru_ru_ru.json",
+      "sha256": "d2df1fec8ca35b3940702637a0d6c24650def2c973d6a049e9e7a028bc8beb28",
+      "size": 42703
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/opacpvp/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/opacpvp/lang/ru_ru_ru_ru.json",
+      "sha256": "2167606491086445d8a98f3dd3c1f0406c44a069f9e03e51c8943d89051945e8",
+      "size": 168
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/openpartiesandclaims/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/openpartiesandclaims/lang/ru_ru_ru_ru.json",
+      "sha256": "20d5908f0224e96f08bc345583f1b6f0d8334c95be53cc940fc5ad9bc88f2b42",
+      "size": 75747
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/origins_fantasy/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/origins_fantasy/lang/ru_ru_ru_ru.json",
+      "sha256": "42095f8c20c59aeb4406f2726c653836cbe9ee6259e78e581d1e81a80538bf19",
+      "size": 19617
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/particle_core/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/particle_core/lang/ru_ru_ru_ru.json",
+      "sha256": "4a4aab34ab399ffd279520857bb5d3371ccf96f9cdf4d328876dd99c921bc730",
+      "size": 3830
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/patchouli/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/patchouli/lang/ru_ru_ru_ru.json",
+      "sha256": "35d50cfd027fe1e219b404880dde367be708b20cdf43c37ffe668baf8f89fedb",
+      "size": 152
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/photon/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/photon/lang/ru_ru_ru_ru.json",
+      "sha256": "b5b3bed24ecae9f06917e3f1891059bf2c03ca3fec2bbc42a60ff78aa5e73163",
+      "size": 83090
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/ponder/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/ponder/lang/ru_ru_ru_ru.json",
+      "sha256": "288944ffb6195f26f1532526332b61655321c237cad150c62c74e138dfc85cae",
+      "size": 39
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/psi/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/psi/lang/ru_ru_ru_ru.json",
+      "sha256": "dbf25acd3043ea7374e8950bcc63a4594de9b5878c684636ed4178de0ce577b9",
+      "size": 1298
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/psitweaks/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/psitweaks/lang/ru_ru_ru_ru.json",
+      "sha256": "ceb9ca0efa56064f98b59f0a9f792c8efc9535af61523d2831691e4981503994",
+      "size": 61654
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/psitweaks_qol/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/psitweaks_qol/lang/ru_ru_ru_ru.json",
+      "sha256": "a78771661aa5cd99a0181e5544d10b563812a308ab348a8786634fa5b9352a8a",
+      "size": 196
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/punchy/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/punchy/lang/ru_ru_ru_ru.json",
+      "sha256": "fa419adb31e7b07401803a700adafe1488f80d658e8698b6ae903dda402c06c0",
+      "size": 47966
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/quark/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/quark/lang/ru_ru_ru_ru.json",
+      "sha256": "e24f7d0c362b4860d06a23033fd7ad8a03fa5ea109a2726b757726ef3999dc5c",
+      "size": 1284
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/quickskin/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/quickskin/lang/ru_ru_ru_ru.json",
+      "sha256": "c6032f6e8c9fd5257c5bd572daba636da919d08735f42536d453715fb0d2daa9",
+      "size": 603
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/realms/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/realms/lang/ru_ru_ru_ru.json",
+      "sha256": "9411bc4e6ea02fecfcc831480010f161d69aa78815e47d639a87941be20a4735",
+      "size": 674
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/rechiseled/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/rechiseled/lang/ru_ru_ru_ru.json",
+      "sha256": "a1d1b09595576c0c0b85f72c9b6399b1b1ba1d9f10c918f9e2127dc4ebe2c503",
+      "size": 303418
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/rechiseledae/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/rechiseledae/lang/ru_ru_ru_ru.json",
+      "sha256": "2820af2cae780d931bc4e62c4ee4608056b9008f19c7a9f4def793fef31ba190",
+      "size": 24406
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/roxy/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/roxy/lang/ru_ru_ru_ru.json",
+      "sha256": "a8ca002885212d416da06ffa23ea8f6885a8b5c655eba1c32cfd0d602d421d13",
+      "size": 2628
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/sodium/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/sodium/lang/ru_ru_ru_ru.json",
+      "sha256": "d6ccf9f0d8f74d2cf42fe611f712d046a57fabf571c4e6824b47bb380d1d4ae7",
+      "size": 12248
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/sodium-extra/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/sodium-extra/lang/ru_ru_ru_ru.json",
+      "sha256": "e2bc85e0c905766e17c030daf85109d8b3726ea3f43747ebefcb59d7928ca251",
+      "size": 5999
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/sodiumdynamiclights/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/sodiumdynamiclights/lang/ru_ru_ru_ru.json",
+      "sha256": "423ceaf46d0c33713dcf1d1a6bad122ca6cbcf56401fd20582a444ed06c50c1e",
+      "size": 1437
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/supermartijn642corelib/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/supermartijn642corelib/lang/ru_ru_ru_ru.json",
+      "sha256": "db0d00cf20bda7f7523c60809a2f7574084b7ab6cf5fa0cf333ff57ee0627bbe",
+      "size": 72
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/supplementaries/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/supplementaries/lang/ru_ru_ru_ru.json",
+      "sha256": "1b2b4e1b2eb42247e586c8c7182490f67954b69216811ad3f5aaca3cb0f02616",
+      "size": 5430
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/titanium/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/titanium/lang/ru_ru_ru_ru.json",
+      "sha256": "081042c8f64b9fba0b99a339237014d8906ec38506c752f2697f4db107b5ce08",
+      "size": 3006
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/torchesbecomesunlight/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/torchesbecomesunlight/lang/ru_ru_ru_ru.json",
+      "sha256": "7e384df903675784029cbf3c576f65388405da4538f84fd6e816e37bb76a1c5d",
+      "size": 50260
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/trender/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/trender/lang/ru_ru_ru_ru.json",
+      "sha256": "296d27776371a1394a30fc276ab2a54159da66a6f16cd2ca11b6ed838b2cfc01",
+      "size": 764
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/visual_recipe_editor/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/visual_recipe_editor/lang/ru_ru_ru_ru.json",
+      "sha256": "205a835889445d3d49c0a6657ea9d3123e6a47400f107a5bfa34c22ad60a1381",
+      "size": 7376
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/voicechat/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/voicechat/lang/ru_ru_ru_ru.json",
+      "sha256": "1db64a652022a076df13b7dd8948c6149294f53f8160b5c59ac3ae65b7a6fb19",
+      "size": 2239
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/waystones/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/waystones/lang/ru_ru_ru_ru.json",
+      "sha256": "f61cfafcfa2e6eec055bf2d83d2e8aa93c8cfb033d0936104b048d3ff5d7c3f3",
+      "size": 23336
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/waystones_tweaks/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/waystones_tweaks/lang/ru_ru_ru_ru.json",
+      "sha256": "ada51093220da15f260d641264d17821aa5c7e942715042e1e554998523b2e48",
+      "size": 277
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/wildfire_gender/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/wildfire_gender/lang/ru_ru_ru_ru.json",
+      "sha256": "22cc1762dcd86e5dc395cdb093a348fcdc6fe73077460a139f284cc6161c6f1d",
+      "size": 4322
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/xaerobetterpvp/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/xaerobetterpvp/lang/ru_ru_ru_ru.json",
+      "sha256": "a8583a105a20a0d91e184c8b9bcc1c349a8212e837c9f48c2be433950cd7e5a0",
+      "size": 74
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/xaerolib/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/xaerolib/lang/ru_ru_ru_ru.json",
+      "sha256": "47ef349ffd80637110b093764e573db29e9e8688137424c2175839188ce78509",
+      "size": 3212
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/xaerominimap/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/xaerominimap/lang/ru_ru_ru_ru.json",
+      "sha256": "3c46f1a566184ed037344679a76c03a609ffbcfb0ead380c9aeb9e2b19442efa",
+      "size": 8689
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/xaeroworldmap/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/xaeroworldmap/lang/ru_ru_ru_ru.json",
+      "sha256": "6bf1d6992c84ebafcb351be1aea0353e85e77c4ca6cd4b274a9ee9b25ce9af8d",
+      "size": 31298
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/assets/zeta/lang/ru_ru_ru_ru.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/assets/zeta/lang/ru_ru_ru_ru.json",
+      "sha256": "c8fd75935f4d147234761276bbb9e6c8b3e7a8a150509f8b820032c0091e6550",
+      "size": 491
+    },
+    {
+      "path": "resourcepacks/AutoTranslator/pack.mcmeta",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/AutoTranslator/pack.mcmeta",
+      "sha256": "5c74648409003b163fd73f848697699354216c007f995800246bd4be73480aa8",
+      "size": 109
+    },
+    {
+      "path": "resourcepacks/Drigo-3D-Lantern-s-x-Punchy.zip",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/Drigo-3D-Lantern-s-x-Punchy.zip",
+      "sha256": "779af72745f9124fb91219fc0e03866cc1e8497b5457b5772f432b8b279487db",
+      "size": 5841542
+    },
+    {
+      "path": "resourcepacks/Enchantment Outlines.zip",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/Enchantment%20Outlines.zip",
+      "sha256": "5afa2f2647b22e52205c50cb0dab4208ef52fdb94565ad86dab55bb76252abac",
+      "size": 2033368
+    },
+    {
+      "path": "resourcepacks/EvenBetterEnchants_v3_1.21.5+.zip",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/EvenBetterEnchants_v3_1.21.5%2B.zip",
+      "sha256": "111b09481dc2e1153f8bdae530fbe0ae3028113fef154e46ab43ceafe7910dc8",
+      "size": 175397
+    },
+    {
+      "path": "resourcepacks/FA+Player-v1.1.zip",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/FA%2BPlayer-v1.1.zip",
+      "sha256": "9ee3ae5b2fe5cd980e4041429dc66d88243f5f2420e2814e5361c746ad937f33",
+      "size": 110203
+    },
+    {
+      "path": "resourcepacks/FA-Objects-v2.1.3.zip",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/FA-Objects-v2.1.3.zip",
+      "sha256": "72ff5252658b6474e686ae979238705f8daea7ce103b98fdd2cc7a83d5cd587c",
+      "size": 142277
+    },
+    {
+      "path": "resourcepacks/FreshAnimations_v1.11.2_1.20.zip",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/FreshAnimations_v1.11.2_1.20.zip",
+      "sha256": "3a36e09638aa72f3b6e36fcfbcb4f9a3ba31a03b09e777466034bf75827c157e",
+      "size": 742790
+    },
+    {
+      "path": "resourcepacks/HyperPunchy-v2.8.zip",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/HyperPunchy-v2.8.zip",
+      "sha256": "96f625f4dc908a95a46fde97cc4973966219b6170cd488cce12ce101857ef2a3",
+      "size": 1171220
+    },
+    {
+      "path": "resourcepacks/Icons v.1.14.zip",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/Icons%20v.1.14.zip",
+      "sha256": "a3c4cf58ed15e3abb8e607de23a018edc6cce0600970d0908ebf8498a3445e0c",
+      "size": 9414964
+    },
+    {
+      "path": "resourcepacks/LowOnFire v26.1§8.zip",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/LowOnFire%20v26.1%C2%A78.zip",
+      "sha256": "25fc89fedc6d47fe2480a60910c65c8fd8b50121aaab919933e47cc6ba730a67",
+      "size": 42760
+    },
+    {
+      "path": "resourcepacks/MB-3D Items Pack 2.4.0.zip",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/MB-3D%20Items%20Pack%202.4.0.zip",
+      "sha256": "e43566f88ff864ab9aab32b3f6f5cde2a21c5806b9f2e89979aeb15cc74bf482",
+      "size": 2420978
+    },
+    {
+      "path": "resourcepacks/MandalasGUI+Dakmode_1.21.6_v2.1.zip",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/MandalasGUI%2BDakmode_1.21.6_v2.1.zip",
+      "sha256": "a760f0271ed5cc363761aac17a0b388cb56b273fa2ba055562d9f2e08965edfb",
+      "size": 726042
+    },
+    {
+      "path": "resourcepacks/Theone's Eating Animation Pack v1.0.zip",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/Theone%27s%20Eating%20Animation%20Pack%20v1.0.zip",
+      "sha256": "d917e9c62ad6f4c64fa6d0b4d5351c818501210ae5d3a244a26c33e1f8d15017",
+      "size": 133949
+    },
+    {
+      "path": "resourcepacks/[1.6] Enhanced Boss Bars.zip",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/%5B1.6%5D%20Enhanced%20Boss%20Bars.zip",
+      "sha256": "da1f0516a9c188da75a5acd94ff48f5c69eb718cdd445e34f664e5572043e8af",
+      "size": 123265
+    },
+    {
+      "path": "resourcepacks/enchant icons 1.21 v1.3.zip",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/enchant%20icons%201.21%20v1.3.zip",
+      "sha256": "78cbfc8aa6994e943cf5247906d1160caff00d7e41430225a517c4a5ba731e24",
+      "size": 168408
+    },
+    {
+      "path": "resourcepacks/§fBetter §2§lLeaves.zip",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/resourcepacks/%C2%A7fBetter%20%C2%A72%C2%A7lLeaves.zip",
+      "sha256": "a916a456a4ea9b0029235d93f161ab79d5437a8503c929f620306b97d3cbc0bc",
+      "size": 56133
+    },
+    {
+      "path": "shaderpacks/Solas-Shader-V3.9.zip",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/shaderpacks/Solas-Shader-V3.9.zip",
+      "sha256": "e207c3c7e2ca572457e03b998dbfa383fb1251324ad78ea7b7faee90b533d748",
+      "size": 1243081
+    },
+    {
+      "path": "kubejs/README.txt",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/kubejs/README.txt",
+      "sha256": "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af",
+      "size": 1203
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/block/example_block.png",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/kubejs/assets/kubejs/textures/block/example_block.png",
+      "sha256": "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc",
+      "size": 247
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/block/mid_tier_mithril.png",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/kubejs/assets/kubejs/textures/block/mid_tier_mithril.png",
+      "sha256": "2845302ce60b802b347f8e865fdaf1fc10299438bed3247f42301df0baf610b9",
+      "size": 671
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/crystal.png",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/kubejs/assets/kubejs/textures/item/crystal.png",
+      "sha256": "f0debb604f2cc0f59a85985efc5683be7ab722eba1dafbe94a8daa9cac202b37",
+      "size": 304887
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/dark_orb.png",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/kubejs/assets/kubejs/textures/item/dark_orb.png",
+      "sha256": "2b928d7312d40f3c2a7045a0490a907f6e6f69baeece0fa06c063faa04a7dfd2",
+      "size": 331
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/livid_dagger.png",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/kubejs/assets/kubejs/textures/item/livid_dagger.png",
+      "sha256": "90200d147a9fdf1a52e9762fd7d98ef02ea4240c279bef10e40dd1b00405eaac",
+      "size": 410
+    },
+    {
+      "path": "kubejs/assets/kubejs/textures/item/mithril.png",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/kubejs/assets/kubejs/textures/item/mithril.png",
+      "sha256": "af8b5a747f7a1558bb851f8c819a3feea68256b133355cfd9ac0d81f5eef5140",
+      "size": 418
+    },
+    {
+      "path": "kubejs/config/client.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/kubejs/config/client.json",
+      "sha256": "0aeb4cb329b896e33a0777a1683b0b813a6f2f0adc5bc2cf3e6d10e18e442fef",
+      "size": 184
+    },
+    {
+      "path": "kubejs/config/common.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/kubejs/config/common.json",
+      "sha256": "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3",
+      "size": 446
+    },
+    {
+      "path": "kubejs/config/web_server.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/kubejs/config/web_server.json",
+      "sha256": "5825a79f1e015c1434f147f7e6fda66a0924880dd30edafe17afc11adccd2876",
+      "size": 120
+    },
+    {
+      "path": "kubejs/data/kubejs/loot_table/blocks/mithril_ore.json",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/kubejs/data/kubejs/loot_table/blocks/mithril_ore.json",
+      "sha256": "aa97f6bd30edad933511388bcd599521db5442da5291918e848a0bb659895b52",
+      "size": 563
+    },
+    {
+      "path": "kubejs/startup_scripts/eternum/enchanted_mithril.js",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/kubejs/startup_scripts/eternum/enchanted_mithril.js",
+      "sha256": "30e5efda1f835de9bc4103dc04b3c1d67c63c0bf2fa27a01a1fa7551548b5539",
+      "size": 316
+    },
+    {
+      "path": "kubejs/startup_scripts/kubejsstudio/blocks.js",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/kubejs/startup_scripts/kubejsstudio/blocks.js",
+      "sha256": "b27e7b6aad117c80484791efa9519c796acbba001b3fd11d82eb51be96d23af3",
+      "size": 319
+    },
+    {
+      "path": "kubejs/startup_scripts/kubejsstudio/items.js",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/kubejs/startup_scripts/kubejsstudio/items.js",
+      "sha256": "e02da298ad9c78b06c63c18bf36e60cf6af626950bb1397faf55c70c7c7fb5b9",
+      "size": 1639
+    },
+    {
+      "path": "kubejs/startup_scripts/livida_core.js",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/kubejs/startup_scripts/livida_core.js",
+      "sha256": "633d1c27cebab46676419feadb38c292a44dbe98acdcfb3b063104af437ca971",
+      "size": 192
+    },
+    {
+      "path": "kubejs/startup_scripts/livida_keys_startup.js",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/kubejs/startup_scripts/livida_keys_startup.js",
+      "sha256": "2de49cdd8b51c36f1804bc56e85e170fbebd4fde4170d23d491a15b398421cc6",
+      "size": 413
     }
   ]
 }

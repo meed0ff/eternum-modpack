@@ -1,0 +1,6 @@
+{
+  "text.autoconfig.combat_roll.option.client.showKeybinding": "Show keybinding on HUD",
+  "text.autoconfig.combat_roll.option.client.showHUDInCreative": "Show Arrow in Creative mode",
+  "text.autoconfig.combat_roll.option.client.keybindingLabelPosition": "Keybinding label position",
+  "text.autoconfig.combat_roll.option.client.showWhenFull": "Show Arrow when full"
+}

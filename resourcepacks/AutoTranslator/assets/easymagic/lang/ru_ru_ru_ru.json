@@ -1,0 +1,8 @@
+{
+  "tag.block.easymagic.unaltered_enchanting_tables": "Unaltered Enchanting Tables",
+  "tag.item.easymagic.reroll_catalysts": "Reroll Catalysts",
+  "container.invalidBlock": "Unable to open. Break and replace to use.",
+  "container.enchant.reroll.many": "%s Amethyst Shards",
+  "container.enchant.reroll.one": "1 Amethyst Shard",
+  "tag.item.easymagic.enchanting_catalysts": "Enchanting Catalysts"
+}

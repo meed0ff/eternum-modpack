@@ -1,0 +1,9 @@
+{
+  "config.apollib.back": "Back",
+  "config.apollib.done": "Save \u0026 Close",
+  "config.apollib.export.tooltip": "Exports the current config file to the clipboard.",
+  "config.apollib.back.tooltip": "Close this screen without saving any changes.",
+  "config.apollib.export": "Export",
+  "config.apollib.default": "Default: ",
+  "config.apollib.done.tooltip": "Save your changes and close the screen."
+}

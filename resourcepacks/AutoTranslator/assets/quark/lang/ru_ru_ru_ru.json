@@ -1,0 +1,21 @@
+{
+  "item.quark.backpack.warning.line_2": "This backpack has items in it, it will be wiped if its not equipped whilst in survival.",
+  "item.quark.backpack.warning.line_1": "WARNING",
+  "quark.misc.merge_shulker_box.invert": "Left-Click to Dump Contents",
+  "entity.quark.torch_arrow": "Torch Arrow",
+  "quark.misc.totem_darksouls": "You feel a sense of dread as a previous Totem of Holding shatters",
+  "advancements.quark.tatami_gaeshi.description": "Hit something with a Bamboo Mat",
+  "quark.misc.insert_shulker_box.invert": "Left-Click to Insert Item",
+  "quark.misc.equip_armor.invert": "Left-Click to Equip",
+  "quark.jei.hint.preamble": "[Quark]\n",
+  "config.jade.plugin_quark.oretoise_eating_cooldown": "Oretoise Eating Cooldown",
+  "quark.gui.config.social.github": "Quark\u0027s GitHub",
+  "quark.misc.trash_item.invert": "Left-Click to Trash Item",
+  "quark.jade.eating_cooldown": "Eating Cooldown: %ds",
+  "advancements.quark.tatami_gaeshi.title": "TATAMI GAESHI!",
+  "block.quark.trapped_lootr_ancient_chest": "Ashen Trapped Loot Chest",
+  "item.quark.smithing_template_rune": "Smithing Template",
+  "item.quark.egg_parrot_gray": "Gray Parrot Egg",
+  "quark.misc.open_shulker.invert": "Left-Click to Open",
+  "block.quark.trapped_ancient_chest": "Ashen Trapped Chest"
+}

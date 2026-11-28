@@ -1,0 +1,6 @@
+{
+  "moreculling.config.category.item_frame": "Item Frame Culling",
+  "moreculling.config.option.paintingCulling": "Painting Culling",
+  "moreculling.config.option.paintingCulling.tooltip": "Culls back and inner faces of the painting",
+  "moreculling.config.category.leaves": "Leaves Culling"
+}

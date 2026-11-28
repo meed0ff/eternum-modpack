@@ -1,0 +1,8 @@
+{
+  "text.autoconfig.bettercombat.option.client.mineWithWeaponWhitelist.@Tooltip": "Weapons with an ID that matches this regex can always mine blocks, even when \u0027Mine with weapons\u0027 is disabled",
+  "text.autoconfig.bettercombat.option.client.mineWithWeaponWhitelist": "Mine with weapon whitelist",
+  "text.autoconfig.bettercombat.option.client.isShowingWeaponTrails.@Tooltip": "Render weapon trail particles for attacks in all perspectives",
+  "text.autoconfig.bettercombat.option.client.isShowingWeaponTrails": "Show weapon swing trails",
+  "text.autoconfig.bettercombat.option.client.isSwingThruGrassSmart": "Smart swing through grass",
+  "text.autoconfig.bettercombat.option.client.isSwingThruGrassSmart.@Tooltip": "Only swing through grass if there are enemies in attack range"
+}

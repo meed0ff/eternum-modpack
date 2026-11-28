@@ -1,0 +1,22 @@
+{
+  "create.gui.stock_keeper.jei_sync.none": "No Synchronisation",
+  "create.keyinfo.ctrl_modifier": "Ctrl Modifier",
+  "create.schematic.tool.flip.description.3": "",
+  "create.gui.stock_keeper.jei_sync.sync_both.description": "The Stock keeper and Recipe Viewer searches will be synchronised",
+  "create.gui.stock_keeper.jei_sync.sync_from_stock_keeper": "Sync from Stock Keeper",
+  "create.gui.stock_keeper.jei_sync.none.description": "Stock Keeper and Recipe Viewer searches are kept independent",
+  "create.gui.stock_keeper.click_to_cycle": "Click to cycle",
+  "create.schematic.tool.print.description.3": "",
+  "tag.item.c.foods.dough.wheat": "Wheat Doughs",
+  "create.keyinfo.alt_modifier": "Alt Modifier",
+  "create.keyinfo.shift_modifier": "Shift Modifier",
+  "create.schematic.tool.move_y.description.3": "",
+  "create.schematic.tool.move_y.description.2": "",
+  "create.gui.stock_keeper.jei_sync.sync_from_stock_keeper.description": "Searching in the Stock keeper will be mirrored by the Recipe Viewer",
+  "create.schematic.tool.rotate.description.2": "",
+  "create.schematic.tool.rotate.description.3": "",
+  "create.gui.stock_keeper.jei_sync.sync_from_jei.description": "Searching in the Recipe viewer will be mirrored by the Stock Keeper",
+  "create.gui.stock_keeper.jei_sync.sync_both": "Sync to and from the Recipe Viewer ",
+  "create.schematic.tool.move.description.3": "",
+  "create.gui.stock_keeper.jei_sync.sync_from_jei": "Sync from Recipe Viewer"
+}

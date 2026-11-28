@@ -1,0 +1,10 @@
+{
+  "midnightconfig.action.file_chooser": "Open file chooser",
+  "midnightlib.modrinth": "Modrinth",
+  "midnightconfig.color_chooser.brightness": "Brightness: %s",
+  "midnightlib.curseforge": "CurseForge",
+  "midnightconfig.action.color_chooser": "Open color chooser",
+  "midnightconfig.color_chooser.hue": "Hue: %s",
+  "midnightconfig.action.list_index": "Editing list at index %s",
+  "midnightconfig.color_chooser.saturation": "Saturation: %s"
+}

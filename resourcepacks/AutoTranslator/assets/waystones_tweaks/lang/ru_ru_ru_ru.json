@@ -1,0 +1,6 @@
+{
+  "gamerule.waystoneSpawnpoint.description": "Can players set their spawnpoint in Waystones?",
+  "gamerule.waystoneSharing": "Waystone Sharing",
+  "gamerule.waystoneSpawnpoint": "Waystone Spawnpoint",
+  "gamerule.waystoneSharing.description": "Will new Waystone be shared?"
+}
