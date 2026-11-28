@@ -16,5 +16,55 @@
   "elyby": {
     "clientId": "astralforge1"
   },
-  "files": []
+  "files": [
+    {
+      "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e",
+      "size": 18382
+    },
+    {
+      "path": "mods/chat_heads-0.15.7-neoforge-1.21.jar",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/mods/chat_heads-0.15.7-neoforge-1.21.jar",
+      "sha256": "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391",
+      "size": 91948
+    },
+    {
+      "path": "mods/jei-1.21.1-neoforge-19.76.1.481.jar",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/mods/jei-1.21.1-neoforge-19.76.1.481.jar",
+      "sha256": "0614f0a6a6ef9d7e0a313b1d71561a561e8af4936e557710034507cfc356908f",
+      "size": 7103608
+    },
+    {
+      "path": "mods/reeses-sodium-options-neoforge-2.2.7-beta.1+mc1.21.1.jar",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/mods/reeses-sodium-options-neoforge-2.2.7-beta.1%2Bmc1.21.1.jar",
+      "sha256": "bf0d8a110273b759f9655093f142494634349d03e903d12ef98f04e1307bca66",
+      "size": 266747
+    },
+    {
+      "path": "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
+      "sha256": "0b6594418245efbe4ae2cf7fde133878d56a4c41eff06e231ba7e1a233e0b615",
+      "size": 1905514
+    },
+    {
+      "path": "mods/sodium-extra-neoforge-0.9.6-beta.1+mc1.21.1.jar",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/mods/sodium-extra-neoforge-0.9.6-beta.1%2Bmc1.21.1.jar",
+      "sha256": "9d34dc007df4fb4958c6a4787f663cd6770adf923b576f511a90b47da70910d8",
+      "size": 483381
+    },
+    {
+      "path": "mods/sodium-neoforge-0.8.14-beta.2+mc1.21.1.jar",
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/meed0ff/eternum-modpack/main/mods/sodium-neoforge-0.8.14-beta.2%2Bmc1.21.1.jar",
+      "sha256": "8d0ab05f32963073c0e128281af574eecaedf990429f8aaab9268b983ca2be6c",
+      "size": 1297912
+    }
+  ]
 }
