@@ -1131,11 +1131,11 @@
       "size": 105825
     },
     {
-      "path": "mods/scholar-neoforge-1.21.1-1.2.11.jar",
+      "path": "mods/scholar-neoforge-1.21.1-1.2.10.jar",
       "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/fX4dIQCo/versions/HyAU2rtB/scholar-neoforge-1.21.1-1.2.11.jar",
-      "sha256": "40327988ea3b2af8758245bdb4981ede24acdb925221aa462c56f19c1d1886e6",
-      "size": 927710
+      "url": "https://cdn.modrinth.com/data/fX4dIQCo/versions/ZIsoNOTJ/scholar-neoforge-1.21.1-1.2.10.jar",
+      "sha256": "dd904e9cb225caad879962576af167129ae92a4b92305e48081387717be82c7d",
+      "size": 927682
     },
     {
       "path": "mods/servercore-neoforge-1.5.19+1.21.1.jar",
